@@ -15,12 +15,12 @@ Swipe right to keep a photo, swipe left to mark it for deletion, and clean up yo
 
 ## 📥 Downloads
 
-Download the files from the [Releases](../../releases) page.
+Download the latest files from the [Releases](../../releases) page.
 
-| File | Platform | Description |
-|---|---|---|
-| `SwipePix.apk` | Android | Ready-to-install Android application |
-| `SwipePix.zip` | iOS | Xcode source project for building and installing SwipePix on your iPhone |
+| File           | Platform | Description                          |
+| -------------- | -------- | ------------------------------------ |
+| `SwipePix.apk` | Android  | Ready-to-install Android application |
+| `SwipePix.ipa` | iOS      | Ready-to-install iPhone application  |
 
 ### 🤖 Android
 
@@ -33,32 +33,44 @@ The APK is already built and ready to install.
 
 ### 🍎 iPhone / iOS
 
-The ZIP contains the iOS source code, not a prebuilt IPA.
+The iOS version is distributed as a prebuilt IPA. You can install it using **Sideloadly**.
 
-To install SwipePix on your iPhone:
+#### Installation using Sideloadly
 
-1. Download `SwipePix.zip`.
-2. Extract the ZIP file.
-3. Open the project in **Xcode** on your Mac.
-4. Connect your iPhone to your Mac.
-5. Select your iPhone as the build target.
-6. Build and run the app on your device.
+1. Download `SwipePix.ipa` from the [Releases](../../releases) page.
+2. Download and install [Sideloadly](https://sideloadly.io/) on your Mac or Windows PC.
+3. Connect your iPhone to your computer using USB.
+4. Open Sideloadly.
+5. Select your connected iPhone.
+6. Drag `SwipePix.ipa` into the IPA field.
+7. Enter your Apple Account email when prompted.
+8. Click **Start** and complete the signing process.
+9. Wait for installation to finish.
 
-You need a Mac with Xcode to build and install the iOS version.
+#### Keep SwipePix installed with automatic refresh
 
-## 🛠️ Source Code
+With a free Apple Account, iOS development-signed apps typically expire after **7 days**.
 
-The source code is for Xcode and is the app of ios is available in this repository.
+You can use Sideloadly's automatic refresh feature to renew the app's signature before it expires:
 
-Clone the repository:
+1. Open Sideloadly on your computer.
+2. Enable its **Automatic Refresh** feature / Sideloadly Daemon if available in your version.
+3. Keep your iPhone connected to the same Wi-Fi network as your computer, or connect it by USB when required.
+4. Allow Sideloadly to refresh the app periodically.
+5. Make sure the app is refreshed before its signing period expires.
 
-```bash
-git clone https://github.com/Gityus13/SwipePix.git
-```
+This allows you to keep using SwipePix continuously by renewing its signature instead of manually reinstalling it every week.
 
-## 📸 Screenshots
+**Important:** This is not a permanent signature. Automatic refresh depends on Sideloadly being configured correctly, your computer being available, and your Apple Account remaining usable. A paid Apple Developer account generally provides a longer signing period.
 
-<!-- Add screenshots here -->
+If iOS blocks the app the first time you open it:
+
+1. Open **Settings** on your iPhone.
+2. Go to **General → VPN & Device Management**.
+3. Select your Apple Account's developer profile.
+4. Tap **Trust** and confirm.
+
+You may also need to enable **Developer Mode** under **Settings → Privacy & Security → Developer Mode**.
 
 ## 📋 Version
 
